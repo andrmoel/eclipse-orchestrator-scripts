@@ -1,0 +1,6 @@
+# JetBrains IDE project files (machine-specific)
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
