@@ -87,11 +87,11 @@ RELEASE,C3,+,00:00:04.5,{cam},30,,,,,,,5000
 ## BAILY'S BEADS #####################
 
 # C2 Baily's Beads (3s before C2 until 3s after C2)
-TAKEPIC,C2,-,00:00:03.5,{cam},1/2000,5.6,100,0.000,RAW+F-JPG,,N,Baily's Beads C2
+TAKEPIC,C2,-,00:00:03.5,{cam},1/4000,5.6,100,0.000,RAW+F-JPG,,N,Baily's Beads C2
 RELEASE,C2,-,00:00:03.0,{cam},6,,,,,,,1000
 
 # C3 Baily's Beads (3s before C3 until 3s after C3)
-TAKEPIC,C3,-,00:00:03.5,{cam},1/2000,5.6,100,0.000,RAW+F-JPG,,N,Baily's Beads C3
+TAKEPIC,C3,-,00:00:03.5,{cam},1/4000,5.6,100,0.000,RAW+F-JPG,,N,Baily's Beads C3
 RELEASE,C3,-,00:00:03.0,{cam},6,,,,,,,1000
 """.format(cam=CAMERA)
 
